@@ -11,7 +11,7 @@ IAAC MaAI · Computational Design hackathon · 2026
 <a href="Datum_v03.gh"><img alt="Grasshopper definition" src="https://img.shields.io/badge/Grasshopper-one_component-1C2120?style=flat-square"></a>
 <a href="datum.py"><img alt="Python 3 script, no plug-ins" src="https://img.shields.io/badge/Python_3-no_plug--ins-1C2120?style=flat-square&logo=python&logoColor=white"></a>
 <a href="#where-it-works-and-where-it-breaks"><img alt="21 test rooms" src="https://img.shields.io/badge/tested-21_rooms-1C2120?style=flat-square"></a>
-<a href="docs/DATUM_demo.mp4"><img alt="Demo video, 82 seconds" src="https://img.shields.io/badge/demo-82_s_video-E5493A?style=flat-square"></a>
+<a href="docs/DATUM_demo.mp4"><img alt="Demo video, 105 seconds" src="https://img.shields.io/badge/demo-105_s_video-E5493A?style=flat-square"></a>
 </p>
 
 DATUM is a design tool for Rhino 8 and Grasshopper. Give it a room outline and a tile, and it tests hundreds of positions for the tile grid, cuts every tile to the real walls, and picks the layout that leaves the fewest thin slivers. It works on any room shape: rectangles, L-shapes, angled walls, arches and free-form rooms.
@@ -108,7 +108,7 @@ The score is DATUM's own design objective, not a building standard. "Best" means
 | Presentation | [`docs/presentation/DATUM_slides.pdf`](docs/presentation/DATUM_slides.pdf), 13 slides |
 | GitHub repo | this repository |
 | Documentation | this README and the process document, [`docs/DATUM_process.pdf`](docs/DATUM_process.pdf) |
-| Video | [`docs/DATUM_demo.mp4`](docs/DATUM_demo.mp4), 82 s with captions; the tool in use: [live in Grasshopper](#live-in-grasshopper) |
+| Video | [`docs/DATUM_demo.mp4`](docs/DATUM_demo.mp4), 105 s with captions; the tool in use: [live in Grasshopper](#live-in-grasshopper) |
 
 ## Files
 
