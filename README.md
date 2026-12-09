@@ -117,3 +117,8 @@ The score is DATUM's own design objective, not a building standard. "Best" means
 | [`Datum_v03.gh`](Datum_v03.gh) | The Grasshopper definition |
 | [`datum.py`](datum.py) | The script inside the DATUM component |
 | [`docs/`](docs/) | Demo video, live recording, process document, slides, animations |
+| [`LICENSE`](LICENSE) | MIT license |
+
+## License
+
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Sahil Khan and Amelia Courtney. It covers the code, the Grasshopper definition and everything in `docs/`.
